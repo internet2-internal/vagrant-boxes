@@ -1,4 +1,4 @@
-### Various Vagrant setups
+### Various Vagrant environments
 
 **macsec** - sets up two MACsec endpoints  
 **rhel7** - vanilla RHEL7  
